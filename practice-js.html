@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Practice | WebLearn</title>
+    <link rel="stylesheet" href="practice-js.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CodeMirror Editor Style -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <a href="index.html" class="brand">
+            <i class="fa-brands fa-js"></i>
+            <div>
+                <h2>WebLearn</h2>
+                <span>JavaScript Practice Lab</span>
+            </div>
+        </a>
+
+        <div class="head-links">
+            <a href="index.html">Home</a>
+            <a href="practice-html-css-js.html">Practice</a>
+            <a href="js.html">JS Course</a>
+            <a href="https://forms.gle/sQonif9G7UkDWfEu8" target="_blank" rel="noopener noreferrer" class="submit-output-link">
+                <i class="fa-solid fa-paper-plane"></i> Submit Output
+            </a>
+        </div>
+
+        <a href="courses.html" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Courses
+        </a>
+    </header>
+
+    <main class="lab-wrapper">
+        <span class="lab-badge">INTERACTIVE SANDBOX</span>
+        <h1>JavaScript Practice</h1>
+        <p class="subtitle">
+            Choose a challenge below, write your JavaScript code, and click <strong>Run Code</strong> to see the output.
+        </p>
+
+        <div class="challenge-tabs" id="challengeTabs">
+            <button type="button" class="tab-btn active" data-index="0">1. Variables &amp; Math</button>
+            <button type="button" class="tab-btn" data-index="1">2. If / Else Condition</button>
+            <button type="button" class="tab-btn" data-index="2">3. Loops &amp; Arrays</button>
+            <button type="button" class="tab-btn" data-index="3">4. Functions</button>
+            <button type="button" class="tab-btn" data-index="4">5. Try it!</button>
+        </div>
+
+        <section class="prompt-card">
+            <div class="prompt-header">
+                <h2 id="challengeTitle">Challenge 1: Variables &amp; Math</h2>
+                <button type="button" class="hint-btn" id="hintBtn">
+                    <i class="fa-regular fa-lightbulb"></i> Show Hint
+                </button>
+            </div>
+            <p id="challengeDesc"></p>
+            <div class="hint-box" id="hintBox" hidden></div>
+        </section>
+
+        <div class="workspace-grid">
+            <div class="panel">
+                <div class="panel-header">
+                    <span><i class="fa-solid fa-code"></i> Code Editor (<code>practice-js.js</code>)</span>
+                    <div class="panel-actions">
+                        <button type="button" class="secondary-btn" id="resetBtn">
+                            <i class="fa-solid fa-rotate-left"></i> Reset
+                        </button>
+                        <button type="button" class="run-btn" id="runBtn">
+                            <i class="fa-solid fa-play"></i> Run Code
+                        </button>
+                    </div>
+                </div>
+                <textarea id="codeEditor" spellcheck="false" aria-label="JavaScript Code Editor"></textarea>
+                <div class="editor-footer">
+                    <button type="button" class="check-btn" id="checkErrorsBtn">
+                        <i class="fa-solid fa-magnifying-glass-check"></i> Check Errors
+                    </button>
+                    <span class="checker-status" id="checkerStatus">Checks missing ;, quotes, (), {}, []</span>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <span><i class="fa-solid fa-terminal"></i> Output Console</span>
+                    <button type="button" class="secondary-btn" id="clearBtn">
+                        <i class="fa-solid fa-trash-can"></i> Clear
+                    </button>
+                </div>
+                <pre id="outputConsole" class="output-box">Ready. Click "Run Code" to test your JavaScript.</pre>
+            </div>
+        </div>
+    </main>
+
+    <!-- CodeMirror Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js"></script>
+
+    <script src="practice-js.js"></script>
+</body>
+</html>

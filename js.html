@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JavaScript Step by Step</title>
+
+    <!-- JavaScript CSS -->
+    <link rel="stylesheet" href="js.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="javascript-page">
+
+    <!-- TOP HEADER -->
+    <header class="top-header">
+        <div class="header-left">
+            <button type="button" id="menuToggle" class="menu-toggle" aria-label="Open lessons menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a href="index.html" class="brand">
+                <span class="js-logo"><i class="fa-brands fa-js"></i></span>
+                <span>JavaScript <span>Tutorial</span></span>
+            </a>
+        </div>
+
+        <nav class="head-links">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Course</a>
+            <a href="practice-html-css-js.html">Practice</a>
+             <a href="https://forms.gle/sQonif9G7UkDWfEu8" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; font-weight: 600;">
+                <i class="fa-solid fa-paper-plane"></i> Submit Output
+            </a>
+        </nav>
+
+        <a href="courses.html" class="back-headcourses">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Courses
+        </a>
+
+        <span class="header-label">JS Tutorial</span>
+    </header>
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="javascript-container">
+
+        <!-- LESSON SIDEBAR -->
+        <aside class="lesson-sidebar" id="lessonDrawer">
+
+            <div class="sidebar-header">
+                <h3>JavaScript Lessons</h3>
+
+                <button type="button" class="close-drawer" id="closeDrawer" aria-label="Close lessons menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                
+            </div>
+            
+
+            <div class="lesson-list" id="lessonList">
+                <!-- Lesson links will be created by JavaScript -->
+            </div>
+            
+
+        </aside>
+
+        <!-- LESSON CONTENT -->
+        <main class="lesson-main">
+
+            <div class="lesson-header">
+                <span class="lesson-category" id="lessonCategory">
+                    GETTING STARTED
+                </span>
+
+                <h1 id="lessonTitle">
+                    Welcome to JavaScript!
+                </h1>
+
+                <p id="lessonDescription">
+                    Learn JavaScript step by step, starting with the basics.
+                </p>
+            </div>
+
+            <div class="lesson-content" id="lessonContent">
+
+                <div class="intro-banner">
+                    <div class="banner-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+
+                    <div>
+                        <h2>Welcome to JavaScript!</h2>
+                        <p>
+                            Learn how to make websites interactive
+                            using JavaScript.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- TAKEAWAYS -->
+            <section class="takeaway-section">
+                <h3>
+                    <i class="fas fa-check-circle"></i>
+                    Key Takeaways
+                </h3>
+
+                <ul id="takeawaysList"></ul>
+            </section>
+
+            <!-- COMMON MISTAKES -->
+            <section class="mistake-section">
+                <h3>
+                    <i class="fas fa-exclamation-circle"></i>
+                    Common Mistakes
+                </h3>
+
+                <ul id="mistakesList"></ul>
+            </section>
+
+            <!-- LESSON QUIZ SECTION (5 QUESTIONS + 3 HEARTS) -->
+            <section class="js-quiz-section" id="jsQuizSection">
+                <div class="js-quiz-header">
+                    <div>
+                        <span class="js-quiz-badge">LESSON CHECKPOINT</span>
+                        <h2><i class="fa-solid fa-circle-question"></i> Lesson Quiz</h2>
+                    </div>
+                    <div class="js-quiz-status">
+                        <span class="js-quiz-progress-badge" id="jsQuizProgressText">Question 1 of 5</span>
+                        <div class="js-hearts-container" id="jsHeartsContainer" aria-label="Remaining lives">
+                            <i class="fa-solid fa-heart js-heart-icon"></i>
+                            <i class="fa-solid fa-heart js-heart-icon"></i>
+                            <i class="fa-solid fa-heart js-heart-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div id="jsQuizBody"></div>
+            </section>
+
+            <!-- LESSON NAVIGATION -->
+            <div class="lesson-navigation">
+
+                <button type="button" id="previousLesson" disabled>
+                    <i class="fas fa-arrow-left"></i>
+                    Previous Lesson
+                </button>
+
+                <button type="button" id="nextLesson">
+                    Next Lesson
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </main>
+    </div>
+
+    <!-- JAVASCRIPT LESSON FILE -->
+      <script src="quizjs.js"></script>
+    <script src="js.js"></script>
+   
+
+</body>
+</html>
